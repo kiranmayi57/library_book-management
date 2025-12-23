@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int books, issued;
+
+    printf("Enter total books: ");
+    scanf("%d", &books);
+
+    printf("Enter issued books: ");
+    scanf("%d", &issued);
+
+    printf("Available books = %d\n", books - issued);
+
+    return 0;
+}
